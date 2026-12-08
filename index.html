@@ -1,0 +1,340 @@
+🦁 Lion, Tiger, Elephant, Wolf, Fox, Bear
+🐼 Panda, Monkey, Gorilla, Eagle, Crocodile
+🐶 Dog, Cat, Horse, Rabbit, Deer
+🦖 Dinosaur, Dragon और दूसरे Fantasy Animals
+अपनी पसंद का Custom Animal लिखने का विकल्प
+Funny, Adventure, Friendship, Racing और Rescue Stories
+15, 30 और 60 सेकंड की Reels
+Hindi Dialogue और Cinematic Video Prompts
+Copy Prompt बटन
+
+!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Wonder World</title>
+<style>
+body {
+  background:#101322;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:20px;
+}
+.container {
+  max-width:500px;
+  margin:auto;
+  background:#202840;
+  padding:22px;
+  border-radius:18px;
+}
+h1 {color:#ffc84a;}
+input,select,button {
+  width:100%;
+  padding:13px;
+  margin:10px 0;
+  border-radius:9px;
+  border:0;
+  box-sizing:border-box;
+  font-size:16px;
+}
+button {
+  background:#ffb52e;
+  font-weight:bold;
+}
+#result {
+  background:#101322;
+  padding:15px;
+  border-radius:10px;
+  text-align:left;
+  min-height:80px;
+  overflow-wrap:anywhere;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🐯 AI WONDER WORLD</h1>
+<h3>AI Reel Prompt Generator</h3>
+
+<input id="character" placeholder="Character name (Sheru Bhai)">
+
+<select id="enemy">
+<option>Tiger</option>
+<option>Lion</option>
+<option>Giant Gorilla</option>
+<option>Robot</option>
+<option>Dragon</option>
+</select>
+
+<select id="duration">
+<option>15 Seconds</option>
+<option>30 Seconds</option>
+<option>60 Seconds</option>
+</select>
+
+<select id="style">
+<option>Funny Desi Style</option>
+<option>Cinematic Realistic</option>
+<option>Fantasy Adventure</option>
+</select>
+
+<button onclick="generate()">Generate Reel Prompt</button>
+
+<h3>Your Prompt</h3>
+<div id="result">Your prompt will appear here...</div>
+
+<button onclick="copyPrompt()">Copy Prompt</button>
+</div>
+
+<script>
+function generate() {
+let c = document.getElementById("character").value || "Sheru Bhai";
+let e = document.getElementById("enemy").value;
+let d = document.getElementById("duration").value;
+let s = document.getElementById("style").value;
+
+let p = `Create a ${d} vertical 9:16 AI video.
+Main character: ${c}.
+Opponent: ${e}.
+Style: ${s}.
+Create an entertaining story with funny Hindi dialogues,
+expressive characters, cinematic camera movements,
+realistic animation, background music and sound effects.
+Keep characters consistent in every scene.
+Make it suitable for Instagram Reels and YouTube Shorts.`;
+
+document.getElementById("result").innerText = p;
+}
+function copyPrompt() {
+let p = document.getElementById("result").innerText;
+navigator.clipboard.writeText(p);
+alert("Prompt copied!");
+}
+</script>
+</body>
+</html>
+
+HTML
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Wonder World</title>
+<style>
+* {box-sizing:border-box}
+body {
+  margin:0;
+  padding:18px;
+  background:#101322;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+.container {
+  max-width:520px;
+  margin:auto;
+  background:#202840;
+  padding:20px;
+  border-radius:18px;
+}
+h1 {color:#ffc84a;text-align:center}
+p {color:#cbd5e1;text-align:center}
+label {display:block;margin-top:15px}
+input,select,button {
+  width:100%;
+  padding:13px;
+  margin-top:8px;
+  border:0;
+  border-radius:9px;
+  font-size:16px;
+}
+button {
+  background:#ffb52e;
+  color:#111;
+  font-weight:bold;
+  cursor:pointer;
+}
+#result {
+  background:#101322;
+  padding:14px;
+  border-radius:10px;
+  min-height:100px;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+.footer {font-size:12px;color:#aaa}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>🌍 AI WONDER WORLD</h1>
+<p>Unlimited Animal Story Ideas</p>
+
+<label>Main Animal</label>
+<select id="animal">
+<option>Lion</option>
+<option>Tiger</option>
+<option>Elephant</option>
+<option>Wolf</option>
+<option>Fox</option>
+<option>Bear</option>
+<option>Panda</option>
+<option>Monkey</option>
+<option>Gorilla</option>
+<option>Eagle</option>
+<option>Crocodile</option>
+<option>Deer</option>
+<option>Rabbit</option>
+<option>Horse</option>
+<option>Dog</option>
+<option>Cat</option>
+<option>Peacock</option>
+<option>Snake</option>
+<option>Giraffe</option>
+<option>Zebra</option>
+<option>Dinosaur</option>
+<option>Dragon</option>
+<option>Custom Animal</option>
+</select>
+
+<label>Custom Animal (Optional)</label>
+<input id="custom" placeholder="Write any animal name">
+
+<label>Second Animal</label>
+<select id="enemy">
+<option>Tiger</option>
+<option>Lion</option>
+<option>Elephant</option>
+<option>Gorilla</option>
+<option>Wolf</option>
+<option>Fox</option>
+<option>Bear</option>
+<option>Eagle</option>
+<option>Panda</option>
+<option>Dragon</option>
+<option>Rabbit</option>
+<option>Dog</option>
+<option>Cat</option>
+<option>Custom Animal</option>
+<option>None</option>
+</select>
+
+<label>Story Type</label>
+<select id="story">
+<option>Funny Comedy</option>
+<option>Adventure</option>
+<option>Friendship</option>
+<option>Animal Rescue</option>
+<option>Race Competition</option>
+<option>Jungle Mystery</option>
+<option>Fantasy Story</option>
+<option>Dance Challenge</option>
+</select>
+
+<label>Video Duration</label>
+<select id="duration">
+<option>15 Seconds</option>
+<option>30 Seconds</option>
+<option>60 Seconds</option>
+</select>
+
+<label>Video Style</label>
+<select id="style">
+<option>Realistic Cinematic</option>
+<option>3D Animation</option>
+<option>Cartoon Animation</option>
+<option>Fantasy 3D</option>
+</select>
+
+<button onclick="generate()">✨ Generate Animal Reel</button>
+
+<h3>🎬 Your AI Video Prompt</h3>
+<div id="result">Your Animal Story Prompt will appear here...</div>
+
+<button onclick="copyPrompt()">📋 Copy Prompt</button>
+
+<p class="footer">
+AI WONDER WORLD | Create Amazing Animal Stories
+</p>
+
+</div>
+
+<script>
+function generate() {
+ let animal = document.getElementById("animal").value;
+ let custom = document.getElementById("custom").value.trim();
+ let enemy = document.getElementById("enemy").value;
+ let story = document.getElementById("story").value;
+ let duration = document.getElementById("duration").value;
+ let style = document.getElementById("style").value;
+
+ if(animal === "Custom Animal") {
+   if(!custom) {
+     alert("Please enter your animal name!");
+     return;
+   }
+   animal = custom;
+ }
+
+ if(enemy === "Custom Animal") {
+   enemy = custom || "another animal";
+ }
+
+ let prompt = `
+AI WONDER WORLD - ANIMAL REEL
+
+Create a ${duration} vertical 9:16 video.
+
+MAIN ANIMAL: ${animal}
+SECOND ANIMAL: ${enemy}
+STORY TYPE: ${story}
+VIDEO STYLE: ${style}
+
+Create an original and entertaining animal story.
+Use expressive animal characters and consistent
+character designs throughout every scene.
+
+Include:
+1. Attractive opening scene.
+2. Interesting story development.
+3. Hindi dialogues and voice acting.
+4. Cinematic camera movements.
+5. Background music and sound effects.
+6. Beautiful environment and lighting.
+7. Memorable ending.
+
+Keep the story family-friendly.
+No graphic violence or gore.
+Make it engaging for Instagram Reels
+and YouTube Shorts.
+
+Make the video visually exciting and original.
+`;
+
+ document.getElementById("result").innerText = prompt;
+}
+
+function copyPrompt() {
+ let text = document.getElementById("result").innerText;
+
+ if(text.includes("will appear here")) {
+   alert("First generate a prompt!");
+   return;
+ }
+
+ if(navigator.clipboard && window.isSecureContext) {
+   navigator.clipboard.writeText(text)
+   .then(() => alert("Prompt Copied!"))
+   .catch(() => alert("Please select and copy the prompt."));
+ } else {
+   alert("Please select and copy the prompt manually.");
+ }
+}
+</script>
+</body>
+</html>
